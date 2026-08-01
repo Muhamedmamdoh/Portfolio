@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Tokens ─────────────────────────────────────────────
+   Neutrals carry a slight green bias so they sit with the
+   verdigris accent instead of reading as default grey.    */
+:root {
+  --bg:        #f4f6f4;
+  --panel:     #eaeeeb;
+  --ink:       #101614;
+  --ink-soft:  #4b5854;
+  --ink-faint: #7d8a85;
+  --rule:      #d3dbd6;
+  --rule-soft: #e2e8e4;
+  --accent:    #10695c;
+  --accent-dim:#8fb8b0;
+  --glow:      rgba(16, 105, 92, 0.09);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:        #0b100f;
+    --panel:     #121917;
+    --ink:       #e7eeeb;
+    --ink-soft:  #9aa8a3;
+    --ink-faint: #6b7975;
+    --rule:      #222d2a;
+    --rule-soft: #1a2321;
+    --accent:    #52c9b2;
+    --accent-dim:#2b5f57;
+    --glow:      rgba(82, 201, 178, 0.10);
+  }
+}
+:root[data-theme="light"] {
+  --bg:        #f4f6f4;
+  --panel:     #eaeeeb;
+  --ink:       #101614;
+  --ink-soft:  #4b5854;
+  --ink-faint: #7d8a85;
+  --rule:      #d3dbd6;
+  --rule-soft: #e2e8e4;
+  --accent:    #10695c;
+  --accent-dim:#8fb8b0;
+  --glow:      rgba(16, 105, 92, 0.09);
+}
+:root[data-theme="dark"] {
+  --bg:        #0b100f;
+  --panel:     #121917;
+  --ink:       #e7eeeb;
+  --ink-soft:  #9aa8a3;
+  --ink-faint: #6b7975;
+  --rule:      #222d2a;
+  --rule-soft: #1a2321;
+  --accent:    #52c9b2;
+  --accent-dim:#2b5f57;
+  --glow:      rgba(82, 201, 178, 0.10);
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.display { font-family: "IBM Plex Serif", Georgia, serif; }
+.mono    { font-family: "IBM Plex Mono", ui-monospace, Consolas, monospace; }
+
+.label {
+  font-family: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+h1, h2, h3 { text-wrap: balance; }
+
+.figure { font-variant-numeric: tabular-nums; }
+
+/* Link underline that grows from the left on hover. */
+.ulink {
+  color: var(--accent);
+  text-decoration: none;
+  background-image: linear-gradient(var(--accent), var(--accent));
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 0.28s ease;
+  padding-bottom: 1px;
+}
+.ulink:hover, .ulink:focus-visible { background-size: 100% 1px; }
+
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Record rows lift a touch on hover — the only motion in the list. */
+.record { transition: background-color 0.3s ease; }
+.record:hover { background-color: var(--glow); }
+
+.reveal { opacity: 0; transform: translateY(14px); }
+.reveal.shown {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.6s cubic-bezier(0.2, 0.7, 0.3, 1),
+              transform 0.6s cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal, .reveal.shown { opacity: 1; transform: none; transition: none; }
+  .ulink { transition: none; }
+}
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff; color: #000; }
+  .record { break-inside: avoid; }
+}

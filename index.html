@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mohamed Mamdoh Ebrahem — Backend Engineer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body class="antialiased">
+    <!-- Theme toggle ─────────────────────────────────────── -->
+    <button
+      id="theme-toggle"
+      type="button"
+      class="no-print mono fixed top-5 right-5 z-50 px-3 py-1.5 text-[10.5px] tracking-[0.16em] uppercase border transition-colors"
+      style="border-color: var(--rule); color: var(--ink-soft); background: var(--panel)"
+    >
+      <span id="theme-label">Dark</span>
+    </button>
+
+    <div class="mx-auto max-w-[1080px] px-6 sm:px-10">
+      <!-- Masthead ───────────────────────────────────────── -->
+      <header class="pt-20 pb-14 sm:pt-28 sm:pb-20">
+        <p class="label mb-6">Cairo, Egypt &nbsp;·&nbsp; Available for backend roles</p>
+
+        <h1
+          class="display font-medium leading-[0.94] tracking-[-0.035em] text-[clamp(2.9rem,9vw,6rem)]"
+        >
+          Mohamed Mamdoh<br />
+          <span style="color: var(--accent)">Ebrahem</span>
+        </h1>
+
+        <p
+          class="mono mt-7 text-[12.5px] sm:text-[13px] tracking-[0.06em] uppercase"
+          style="color: var(--ink-soft)"
+        >
+          Software Engineer — .NET · ASP.NET Core · Angular
+        </p>
+
+        <p
+          class="mt-8 max-w-[62ch] text-[16.5px] leading-[1.7]"
+          style="color: var(--ink-soft)"
+        >
+          Three years building enterprise .NET systems that carry real operational
+          weight — multi-tenant social platforms, government-facing document and
+          claims workflows, and the layered backends underneath them. I work close
+          to the domain: schemas, business rules, and the APIs that hold them together.
+        </p>
+
+        <nav class="mt-9 flex flex-wrap gap-x-7 gap-y-3 text-[14px]">
+          <a class="ulink" href="mailto:mohamedmamdo.dev@gmail.com">mohamedmamdo.dev@gmail.com</a>
+          <a class="ulink" href="https://www.linkedin.com/in/mohamed-mamdoh-8587b6371">LinkedIn</a>
+          <a class="ulink" href="https://github.com/Muhamedmamdoh">GitHub</a>
+          <span class="mono figure" style="color: var(--ink-faint)">+20 112 150 5985</span>
+        </nav>
+      </header>
+
+      <!-- Projects ───────────────────────────────────────── -->
+      <section aria-labelledby="work-heading">
+        <div
+          class="flex items-baseline justify-between border-t pt-4 pb-2"
+          style="border-color: var(--ink)"
+        >
+          <h2 id="work-heading" class="label" style="color: var(--ink)">Selected work</h2>
+          <span class="label figure">06 records</span>
+        </div>
+
+        <!-- Record: Quartz -->
+        <article
+          class="record reveal grid grid-cols-1 md:grid-cols-[210px_1fr] gap-y-5 md:gap-x-12 border-b py-10 px-3 -mx-3"
+          style="border-color: var(--rule)"
+        >
+          <aside class="flex flex-col gap-4">
+            <div>
+              <p class="label mb-1.5">Platform</p>
+              <p class="mono text-[12.5px]" style="color: var(--ink-soft)">
+                Mobile API + admin panel
+              </p>
+            </div>
+            <div>
+              <p class="label mb-1.5">Scale</p>
+              <ul class="mono figure text-[12.5px] space-y-0.5" style="color: var(--ink-soft)">
+                <li>~50 entities</li>
+                <li>50+ migrations</li>
+                <li>.NET 9 · Angular 19</li>
+              </ul>
+            </div>
+            <div>
+              <p class="label mb-1.5">Source</p>
+              <p class="mono text-[12px]" style="color: var(--ink-faint)">
+                Private — company TFS
+              </p>
+            </div>
+          </aside>
+
+          <div>
+            <h3 class="display text-[26px] sm:text-[30px] font-medium tracking-[-0.02em] leading-tight">
+              Quartz
+            </h3>
+            <p class="mt-1.5 text-[15px]" style="color: var(--ink-faint)">
+              Multi-tenant, location-aware social community platform
+            </p>
+
+            <ul class="mt-6 space-y-3 text-[15px] leading-[1.65] max-w-[68ch]">
+              <li>
+                Built the backend on ABP Framework and .NET 9 — a mobile REST API plus an
+                Angular 19 back-office served from one ASP.NET Core host, layered across
+                domain, application, persistence, and web modules.
+              </li>
+              <li>
+                Owned the Posts module end to end: multipart publishing with media upload,
+                inline polls, hashtag extraction, content validation, the engagement graph
+                (comments, reactions, shares, saves), and an aggregated post read model.
+              </li>
+              <li>
+                Implemented geo-scoped publishing over SQL Server
+                <span class="mono">geography</span> columns with NetTopologySuite, and a
+                privacy model deriving stable per-post pseudonyms from salted hashes.
+              </li>
+              <li>
+                Built real-time chat on SignalR — presence, conversation groups, typing
+                indicators — keeping persistence in the REST services so no unit-of-work
+                logic runs inside a hub invocation.
+              </li>
+            </ul>
+
+            <ul class="mt-6 flex flex-wrap gap-1.5" aria-label="Technologies">
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">.NET 9</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">ABP Framework</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">EF Core</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">SQL Server Spatial</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">SignalR</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">Angular 19</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">xUnit</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Record: Automobile Federation -->
+        <article
+          class="record reveal grid grid-cols-1 md:grid-cols-[210px_1fr] gap-y-5 md:gap-x-12 border-b py-10 px-3 -mx-3"
+          style="border-color: var(--rule)"
+        >
+          <aside class="flex flex-col gap-4">
+            <div>
+              <p class="label mb-1.5">Platform</p>
+              <p class="mono text-[12.5px]" style="color: var(--ink-soft)">
+                Back-office + public site + API
+              </p>
+            </div>
+            <div>
+              <p class="label mb-1.5">Scale</p>
+              <ul class="mono figure text-[12.5px] space-y-0.5" style="color: var(--ink-soft)">
+                <li>~100 entities</li>
+                <li>140+ migrations</li>
+                <li>~55K lines of C#</li>
+              </ul>
+            </div>
+            <div>
+              <p class="label mb-1.5">Source</p>
+              <p class="mono text-[12px]" style="color: var(--ink-faint)">
+                Private — company TFS
+              </p>
+            </div>
+          </aside>
+
+          <div>
+            <h3 class="display text-[26px] sm:text-[30px] font-medium tracking-[-0.02em] leading-tight">
+              Automobile Federation
+            </h3>
+            <p class="mt-1.5 text-[15px]" style="color: var(--ink-faint)">
+              Vehicle documents, insurance claims and inventory management
+            </p>
+
+            <ul class="mt-6 space-y-3 text-[15px] leading-[1.65] max-w-[68ch]">
+              <li>
+                Built and maintained a layered .NET 8 platform serving an MVC back-office,
+                a public Razor website, and a JWT-secured REST API for mobile, over a shared
+                generic repository and unit-of-work.
+              </li>
+              <li>
+                Implemented the Carnet de Passages and international driving permit issuing
+                workflows as multi-step wizards that resolve customer, vehicle, drivers, and
+                insurance data in one transactional save.
+              </li>
+              <li>
+                Delivered the insurance claims module and a serialized document inventory
+                subsystem — per-branch allocation, inter-branch transfers with ownership
+                validation, and an append-only history trail.
+              </li>
+              <li>
+                Built dynamic page-level authorization resolved at runtime from role/page
+                mappings, a cache-aware repository over Redis/SQL/in-memory caching, and
+                PDF and Excel reporting with a custom Arabic font resolver for RTL output.
+              </li>
+            </ul>
+
+            <ul class="mt-6 flex flex-wrap gap-1.5" aria-label="Technologies">
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">.NET 8</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">ASP.NET Core MVC</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">Web API</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">EF Core</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">SQL Server</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">Redis</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">iText · QuestPDF</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Record: DropSystem -->
+        <article
+          class="record reveal grid grid-cols-1 md:grid-cols-[210px_1fr] gap-y-5 md:gap-x-12 border-b py-10 px-3 -mx-3"
+          style="border-color: var(--rule)"
+        >
+          <aside class="flex flex-col gap-4">
+            <div>
+              <p class="label mb-1.5">Platform</p>
+              <p class="mono text-[12.5px]" style="color: var(--ink-soft)">
+                Web API + MVC application
+              </p>
+            </div>
+            <div>
+              <p class="label mb-1.5">Domain</p>
+              <ul class="mono figure text-[12.5px] space-y-0.5" style="color: var(--ink-soft)">
+                <li>6-level org hierarchy</li>
+                <li>Plans replicated per level</li>
+              </ul>
+            </div>
+            <div>
+              <p class="label mb-1.5">Source</p>
+              <p class="mono text-[12px]" style="color: var(--ink-faint)">
+                Private — company TFS
+              </p>
+            </div>
+          </aside>
+
+          <div>
+            <h3 class="display text-[26px] sm:text-[30px] font-medium tracking-[-0.02em] leading-tight">
+              DropSystem
+            </h3>
+            <p class="mt-1.5 text-[15px]" style="color: var(--ink-faint)">
+              Organizational activity and task management platform
+            </p>
+
+            <ul class="mt-6 space-y-3 text-[15px] leading-[1.65] max-w-[68ch]">
+              <li>
+                Built activity and task management, planning, evaluation, and reporting
+                modules over a shared ASP.NET Core Web API, alongside an MVC/Razor
+                web application.
+              </li>
+              <li>
+                Designed a normalized SQL Server schema modelling a six-level organizational
+                hierarchy — sectors through departments — with plans and goals replicated per
+                level, using EF Core and the Repository and Unit of Work patterns.
+              </li>
+              <li>
+                Implemented a task-assignment workflow with responsible-employee and
+                work-team models and a full status lifecycle, including soft-delete history
+                and reassignment rules.
+              </li>
+              <li>
+                Built a background service that precomputes key metrics to power a
+                consolidated dashboard across all managements, cutting on-demand query load
+                and improving dashboard response times.
+              </li>
+            </ul>
+
+            <ul class="mt-6 flex flex-wrap gap-1.5" aria-label="Technologies">
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">ASP.NET Core</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">Web API</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">EF Core</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">Hosted Services</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">Serilog · Sentry</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">EPPlus · iText</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Record: LunchBox -->
+        <article
+          class="record reveal grid grid-cols-1 md:grid-cols-[210px_1fr] gap-y-5 md:gap-x-12 border-b py-10 px-3 -mx-3"
+          style="border-color: var(--rule)"
+        >
+          <aside class="flex flex-col gap-4">
+            <div>
+              <p class="label mb-1.5">Platform</p>
+              <p class="mono text-[12.5px]" style="color: var(--ink-soft)">
+                Web API + Angular SPA
+              </p>
+            </div>
+            <div>
+              <p class="label mb-1.5">Contribution</p>
+              <ul class="mono text-[12.5px] space-y-0.5" style="color: var(--ink-soft)">
+                <li>Student module</li>
+                <li>Guardian module</li>
+                <li>Vendor module</li>
+              </ul>
+            </div>
+            <div>
+              <p class="label mb-1.5">Source</p>
+              <p class="mono text-[12px]" style="color: var(--ink-faint)">
+                Private — company TFS
+              </p>
+            </div>
+          </aside>
+
+          <div>
+            <h3 class="display text-[26px] sm:text-[30px] font-medium tracking-[-0.02em] leading-tight">
+              LunchBox
+            </h3>
+            <p class="mt-1.5 text-[15px]" style="color: var(--ink-faint)">
+              School meal ordering platform
+            </p>
+
+            <ul class="mt-6 space-y-3 text-[15px] leading-[1.65] max-w-[68ch]">
+              <li>
+                Contributed to a meal ordering platform on an ASP.NET Core Web API backend
+                with an Angular single-page frontend over SQL Server.
+              </li>
+              <li>
+                Built the Vendor module, letting vendors manage their food item
+                catalogue — items, pricing, and availability — without admin intervention.
+              </li>
+              <li>
+                Built the Guardian and Student modules, modelling the guardian-to-student
+                relationship and letting guardians place and manage orders for the students
+                linked to their account.
+              </li>
+              <li>
+                Implemented role-based workflows separating what vendors, guardians, and
+                administrators can reach.
+              </li>
+            </ul>
+
+            <ul class="mt-6 flex flex-wrap gap-1.5" aria-label="Technologies">
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">C#</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">ASP.NET Core Web API</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">Angular</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">TypeScript</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">SQL Server</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Record: Gym Management -->
+        <article
+          class="record reveal grid grid-cols-1 md:grid-cols-[210px_1fr] gap-y-5 md:gap-x-12 border-b py-10 px-3 -mx-3"
+          style="border-color: var(--rule)"
+        >
+          <aside class="flex flex-col gap-4">
+            <div>
+              <p class="label mb-1.5">Platform</p>
+              <p class="mono text-[12.5px]" style="color: var(--ink-soft)">
+                ASP.NET Core MVC
+              </p>
+            </div>
+            <div>
+              <p class="label mb-1.5">Structure</p>
+              <ul class="mono figure text-[12.5px] space-y-0.5" style="color: var(--ink-soft)">
+                <li>3 layers — DAL · BLL · UI</li>
+                <li>11 domain models</li>
+              </ul>
+            </div>
+            <div>
+              <p class="label mb-1.5">Source</p>
+              <a
+                class="ulink mono text-[12px] break-words"
+                href="https://github.com/Muhamedmamdoh/GymManagmentSolution"
+                >github.com/Muhamedmamdoh/<wbr />GymManagmentSolution</a
+              >
+            </div>
+          </aside>
+
+          <div>
+            <h3 class="display text-[26px] sm:text-[30px] font-medium tracking-[-0.02em] leading-tight">
+              Gym Management System
+            </h3>
+            <p class="mt-1.5 text-[15px]" style="color: var(--ink-faint)">
+              Membership, sessions and booking management
+            </p>
+
+            <ul class="mt-6 space-y-3 text-[15px] leading-[1.65] max-w-[68ch]">
+              <li>
+                Built a three-layer ASP.NET Core MVC application separating data access,
+                business logic, and presentation, with a generic repository over EF Core and
+                per-entity fluent configurations.
+              </li>
+              <li>
+                Modelled the gym domain — members, trainers, plans, memberships, sessions,
+                bookings, categories, and health records — with EF Core migrations against
+                SQL Server.
+              </li>
+              <li>
+                Implemented service-layer workflows behind interfaces (member registration,
+                plan activation toggling, session scheduling and trainer assignment), using a
+                Result type so callers handle success and failure the same way everywhere.
+              </li>
+              <li>
+                Mapped entities to dedicated view models through AutoMapper profiles, keeping
+                the domain isolated from the UI.
+              </li>
+            </ul>
+
+            <ul class="mt-6 flex flex-wrap gap-1.5" aria-label="Technologies">
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">ASP.NET Core MVC</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">EF Core</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">SQL Server</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">AutoMapper</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">Repository Pattern</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Record: E-Commerce -->
+        <article
+          class="record reveal grid grid-cols-1 md:grid-cols-[210px_1fr] gap-y-5 md:gap-x-12 border-b py-10 px-3 -mx-3"
+          style="border-color: var(--rule)"
+        >
+          <aside class="flex flex-col gap-4">
+            <div>
+              <p class="label mb-1.5">Platform</p>
+              <p class="mono text-[12.5px]" style="color: var(--ink-soft)">
+                ASP.NET Core Web API
+              </p>
+            </div>
+            <div>
+              <p class="label mb-1.5">Source</p>
+              <a
+                class="ulink mono text-[12px] break-words"
+                href="https://github.com/Muhamedmamdoh/ECommerce"
+                >github.com/Muhamedmamdoh/<wbr />ECommerce</a
+              >
+            </div>
+          </aside>
+
+          <div>
+            <h3 class="display text-[26px] sm:text-[30px] font-medium tracking-[-0.02em] leading-tight">
+              E-Commerce API
+            </h3>
+            <p class="mt-1.5 text-[15px]" style="color: var(--ink-faint)">
+              Product catalogue and ordering backend
+            </p>
+
+            <ul class="mt-6 space-y-3 text-[15px] leading-[1.65] max-w-[68ch]">
+              <li>Developed an e-commerce platform using ASP.NET Core Web API and a layered architecture.</li>
+              <li>Implemented core backend modules for product operations, user access, and API functionality.</li>
+              <li>Built data-driven services using Entity Framework Core and SQL Server.</li>
+            </ul>
+
+            <ul class="mt-6 flex flex-wrap gap-1.5" aria-label="Technologies">
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">ASP.NET Core Web API</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">EF Core</li>
+              <li class="mono text-[11px] px-2 py-1 border" style="border-color: var(--rule); color: var(--ink-soft)">SQL Server</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <!-- Capabilities ───────────────────────────────────── -->
+      <section aria-labelledby="skills-heading" class="pt-16 pb-4">
+        <div
+          class="flex items-baseline justify-between border-t pt-4 pb-8"
+          style="border-color: var(--ink)"
+        >
+          <h2 id="skills-heading" class="label" style="color: var(--ink)">Capabilities</h2>
+        </div>
+
+        <dl class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-10 gap-y-8">
+          <div>
+            <dt class="label mb-3">Backend</dt>
+            <dd class="text-[14.5px] leading-[1.75]" style="color: var(--ink-soft)">
+              C#, ASP.NET Core, MVC, Web API, REST, SignalR, Background &amp; Hosted Services
+            </dd>
+          </div>
+          <div>
+            <dt class="label mb-3">Data</dt>
+            <dd class="text-[14.5px] leading-[1.75]" style="color: var(--ink-soft)">
+              Entity Framework Core, LINQ, SQL Server, spatial data, Redis and distributed caching
+            </dd>
+          </div>
+          <div>
+            <dt class="label mb-3">Architecture</dt>
+            <dd class="text-[14.5px] leading-[1.75]" style="color: var(--ink-soft)">
+              Layered and clean architecture, SOLID, Repository and Unit of Work, ASP.NET Identity, JWT
+            </dd>
+          </div>
+          <div>
+            <dt class="label mb-3">Frontend &amp; tooling</dt>
+            <dd class="text-[14.5px] leading-[1.75]" style="color: var(--ink-soft)">
+              Angular, TypeScript, HTML, CSS, Git, TFS, Azure DevOps, Swagger
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- Footer ─────────────────────────────────────────── -->
+      <footer class="mt-20 border-t pt-8 pb-16" style="border-color: var(--rule)">
+        <p class="text-[14px] leading-[1.7] max-w-[62ch]" style="color: var(--ink-faint)">
+          Company projects live on a private TFS server and cannot be linked publicly.
+          Happy to walk through the architecture and specific code paths in a conversation.
+        </p>
+        <p class="label mt-8">
+          <a class="ulink" href="mailto:mohamedmamdo.dev@gmail.com">Get in touch</a>
+        </p>
+      </footer>
+    </div>
+
+    <script>
+      (function () {
+        // ── Theme ──────────────────────────────────────────
+        var root = document.documentElement;
+        var btn = document.getElementById("theme-toggle");
+        var lbl = document.getElementById("theme-label");
+
+        function systemPrefersDark() {
+          return window.matchMedia("(prefers-color-scheme: dark)").matches;
+        }
+        function currentIsDark() {
+          var set = root.getAttribute("data-theme");
+          return set ? set === "dark" : systemPrefersDark();
+        }
+        function syncLabel() {
+          lbl.textContent = currentIsDark() ? "Light" : "Dark";
+        }
+        btn.addEventListener("click", function () {
+          root.setAttribute("data-theme", currentIsDark() ? "light" : "dark");
+          syncLabel();
+        });
+        syncLabel();
+
+        // ── Reveal on scroll ───────────────────────────────
+        var items = document.querySelectorAll(".reveal");
+        var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        if (reduced || !("IntersectionObserver" in window)) {
+          items.forEach(function (el) {
+            el.classList.add("shown");
+          });
+          return;
+        }
+
+        var io = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("shown");
+                io.unobserve(entry.target);
+              }
+            });
+          },
+          { rootMargin: "0px 0px -8% 0px", threshold: 0.06 }
+        );
+        items.forEach(function (el) {
+          io.observe(el);
+        });
+      })();
+    </script>
+  </body>
+</html>
