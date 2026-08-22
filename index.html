@@ -863,6 +863,8 @@
             if (!img || img.tagName !== "IMG") return;
             var view = img.closest(".shot-view");
             if (view) view.classList.add("is-missing");
+            var card = img.closest("article.card");
+            if (card) card.classList.add("no-shot");
           },
           true
         );

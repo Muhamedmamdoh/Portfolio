@@ -439,30 +439,16 @@ button:focus-visible {
 }
 .shot-view:hover::after { opacity: 1; transform: none; }
 
-/* Graceful state before a real screenshot is dropped in. */
-.shot-view.is-missing { cursor: default; }
-.shot-view.is-missing img { display: none; }
-.shot-view.is-missing::after { display: none; }
-.shot-view.is-missing::before {
-  content: attr(data-fallback);
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  padding: 1.5rem;
-  text-align: center;
-  font-family: "JetBrains Mono", ui-monospace, Consolas, monospace;
-  font-size: 11px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--ink-faint);
-  background-color: var(--surface-2);
-  background-image:
-    repeating-linear-gradient(
-      -45deg,
-      var(--rule-soft) 0 1px,
-      transparent 1px 11px
-    );
+/* No screenshot on disk yet — drop the frame entirely and let the prose take
+   the full width, so a card without an image reads as finished rather than
+   broken. Adding the file later restores the two-column layout on its own. */
+.card.no-shot figure.shot { display: none; }
+
+@media (min-width: 1024px) {
+  article.card.no-shot > div {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  article.card.no-shot > div > div { max-width: 82ch; }
 }
 
 /* ═══════════════════════════════════════════════════════════
